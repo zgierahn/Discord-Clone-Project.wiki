@@ -20,18 +20,15 @@ store = {
       },
     },
   },
-  events: {
-    allEvents: {
-      [eventId]: {
-        eventData,
-        Group: {
-          groupData,
-        },
-        Venue: {
-          venueData,
-        },
+  channels: {
+    allChannels: {
+      [channelId]: {
+        channelData,
       },
     },
+    singleChannel: {
+      channelData
+    }
     // In this slice we have much more info about the event than in the allEvents slice.
     singleEvent: {
       eventData,
