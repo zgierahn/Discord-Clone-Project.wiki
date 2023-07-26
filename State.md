@@ -1,3 +1,4 @@
+```.js
 Welcome to the Discord-clone wiki!
 
 store = {
@@ -28,18 +29,20 @@ store = {
     },
     singleChannel: {
       channelData
-    }
-    // In this slice we have much more info about the event than in the allEvents slice.
-    singleEvent: {
-      eventData,
-      Group: {
-        groupData,
-      },
-      // Note that venue here will have more information than venue did in the all events slice.
-      Venue: {
-        venueData,
-      },
-      EventImages: [imagesData],
     },
   },
+  messages: {
+   allMessages: {
+     [messageId]: {
+       messageData
+       },
+   singleMessage: {
+     messageData
+     },
+   },
+   },
+  reactions: {
+   reactionData
+   },  
 };
+```
