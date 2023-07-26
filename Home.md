@@ -1,6 +1,7 @@
 Welcome to the Discord-Clone-Project wiki!
 
-![Untitled (1)](https://github.com/zgierahn/Discord-Clone-Project/assets/125857252/e07b93dc-50e2-4a9a-bd74-484822131721)
+![Untitled](https://github.com/zgierahn/Discord-Clone-Project/assets/125857252/6aef7f39-e00d-4369-8c66-1563644ab2ce)
+
 
 
 
