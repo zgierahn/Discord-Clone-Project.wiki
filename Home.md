@@ -6,7 +6,7 @@ Welcome to the Discord-Clone-Project wiki!
 
 
 
-Features - MVP List
+Features List
 
 Servers:
 -Users should be able to view all publicly created servers.
