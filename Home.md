@@ -23,7 +23,6 @@ Channels:
 Messages:
 -Users should be able to view all messages in a channel.
 -Users should be able to create new messages.
--Users should be able to update messages they sent.
 -Users should be able to delete messages they sent.
 
 Reactions:
