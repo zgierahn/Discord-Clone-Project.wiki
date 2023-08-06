@@ -11,11 +11,11 @@ Frontend Routes:
 Backend Routes:
 
 Auth Routes: '/api/auth'
-  -Authenticate:'/'
-  -Login: '/login'
-  -Logout: '/logout'
-  -Sign up: '/signup'
-  -Unauthorized:'/unauthorized'
+-Authenticate:'/'
+-Login: '/login'
+-Logout: '/logout'
+-Sign up: '/signup'
+-Unauthorized:'/unauthorized'
 
 User Routes: '/api/users'
   -Login:'/'
