@@ -1,5 +1,5 @@
-```.js
 Welcome to the Discord-clone wiki!
+```.js
 
 store = {
   session: {},
