@@ -1,7 +1,7 @@
 Welcome to the Discord-Clone-Project wiki!
 
-A link to our site hosted on render! --> 
-![render link](https://discord-flask-clone.onrender.com)
+A link to our site hosted on render! -->  ![render link](https://discord-flask-clone.onrender.com)
+[[https://discord-flask-clone.onrender.com|Discord Clone]]
 
 
 ![Untitled (1)](https://github.com/zgierahn/Discord-Clone-Project/assets/125857252/c75d2303-751a-4078-8270-bb41348fb50a)
